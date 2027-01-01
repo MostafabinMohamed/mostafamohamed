@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,9 +8,13 @@
   <title>الأرشيف — مصطفى محمد</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body data-page="archive">
   <div id="site-header"></div>
   <main class="page-shell inner-page">
@@ -19,8 +24,11 @@
       <p>مكان للكتابات والمواد التي أريد الاحتفاظ بها والعودة إليها.</p>
     </header>
     <section class="listing-tools" aria-label="البحث والتصفية">
-      <label class="search-box"><span class="sr-only">ابحث في الأرشيف</span><span class="search-icon">⌕</span><input id="post-search" type="search" placeholder="ابحث في الأرشيف..." autocomplete="off"></label>
-      <label class="filter-select"><span class="sr-only">التصنيف</span><select id="category-filter"><option value="all">كل التصنيفات</option></select></label>
+      <label class="search-box"><span class="sr-only">ابحث في الأرشيف</span><span class="search-icon">⌕</span><input
+          id="post-search" type="search" placeholder="ابحث في الأرشيف..." autocomplete="off"></label>
+      <label class="filter-select"><span class="sr-only">التصنيف</span><select id="category-filter">
+          <option value="all">كل التصنيفات</option>
+        </select></label>
       <span id="results-count" class="results-count"></span>
     </section>
     <div id="post-list" class="post-list"></div>
@@ -29,4 +37,5 @@
   <script src="content.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

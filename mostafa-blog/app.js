@@ -49,7 +49,10 @@
     el.innerHTML = `<footer class="site-footer"><div class="footer-inner">
       <span class="footer-name">مصطفى محمد</span>
       <span>مساحة شخصية للكتابة والحفظ</span>
-      <span>© ${new Date().getFullYear()}</span>
+      <div class="footer-meta">
+        <span>© ${new Date().getFullYear()}</span>
+        <a class="social-link" href="https://www.facebook.com/profile.php?id=61592133960951" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" title="فيسبوك"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      </div>
     </div></footer>`;
   }
 
